@@ -15,7 +15,7 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
             ByeView()
         }
-        .padding(10)
+        .padding()
     }
 }
 
